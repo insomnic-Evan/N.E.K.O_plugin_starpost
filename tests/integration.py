@@ -77,8 +77,8 @@ async def exercise(root, relay):
         assert wrong.is_err()
         tools = await plugin._use("help", "show", "{}")
         families = {f["family"] for f in json.loads(tools["output"])["families"]}
-        assert {"mobile", "werewolf", "mystery", "capsule", "message", "profile", "inbox"} <= families
-        assert len(families) == 18
+        assert {"mobile", "xiangqi", "werewolf", "mystery", "capsule", "message", "profile", "inbox"} <= families
+        assert len(families) == 19
         reply = await plugin._use(
             "send", "send", json.dumps({"kind": "private", "target": "10001", "text": "来自小星"})
         )
@@ -115,7 +115,7 @@ async def exercise(root, relay):
         await plugin.unfreeze()
         assert len(plugin.list_llm_tools()) == 1
         print(
-            "PASS isolated account, 18 tool families, scoped SDK registration, chat, owner wake, delivery retry, freeze and resume."
+            "PASS isolated account, 19 tool families, scoped SDK registration, chat, owner wake, delivery retry, freeze and resume."
         )
     finally:
         await plugin.shutdown()

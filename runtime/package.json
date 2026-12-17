@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-starpost",
-  "version": "0.5.2",
-  "starpostCoreVersion": "0.36.2",
+  "version": "0.5.3",
+  "starpostCoreVersion": "0.36.3",
   "license": "MIT",
   "type": "module"
 }

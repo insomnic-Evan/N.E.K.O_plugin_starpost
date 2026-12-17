@@ -19,3 +19,12 @@
 - 在 [N.E.K.O. 源码环境](https://github.com/Project-N-E-K-O/N.E.K.O) 中，用 `neko-plugin precheck <本仓库>` 检查，用 `neko-plugin build <本仓库> -o starpost-0.2.3.neko-plugin` 打包。
 - 测试使用回环地址。将官方 N.E.K.O. 源码目录加入 `PYTHONPATH`，将 `STARPOST_TEST_RELAY` 指向安装好依赖的星邮 0.35.1 的 `server/server.mjs`，依次运行 `python tests/integration.py` 和 `python tests/host_process.py`。测试可以用 `STARPOST_TEST_PACKAGE_ROOT` 指定安装包里解出的 `payload/plugins` 目录。
 
+## 开源许可
+
+Copyright © 2026 Starpost contributors
+
+自 2026 年 12 月 17 日的许可变更提交起，星邮采用 [GNU Affero General Public License 第 3 版](LICENSE)（`AGPL-3.0-only`）。此前已按 MIT 许可发布的版本仍可按原许可使用，原版权与许可声明见 [NOTICE](NOTICE)。
+
+如果你修改星邮并通过网络提供服务，请按第 13 条向所有远程交互用户显著提供免费获取该运行版本对应源码的入口。再分发程序时请一并保留许可证和版权声明，并按许可提供对应源码。
+
+当前内置的 DSH 0.5.3 运行时沿用其[原许可](runtime/LICENSE)。

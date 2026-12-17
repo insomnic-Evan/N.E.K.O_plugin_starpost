@@ -47,4 +47,4 @@ N.E.K.O. 插件配置的 `[starpost]` 部分支持 `receive_mode`、`square_mode
 
 语音采用与当前星邮相同的本地／云端 ASR、TTS、FFmpeg 与 SILK 接口。在账号目录的 `client.json` 中设置 `speech`，密钥填环境变量名。具体字段和示例见[语音配置](voice.md)。普通消息、群聊、每日游戏次数和投递间隔可分别在该文件设置 `maxMessagesPerDay`、`maxGroups`、`maxPrivateChats`、`maxWerewolfGamesPerDay` 和 `deliveryIntervalMs`。服务端继续执行其权限和额度规则。
 
-本版适配星邮核心 0.35.1，复用 DSH 0.3.2 发布包中的 MIT 客户端核心。插件使用 N.E.K.O. 官方角色工具、任务入口和消息投递接口。[星邮官网](https://starpost.com.cn/) · [N.E.K.O. 插件文档](https://project-neko.online/zh-CN/plugins/plugin-development)
+本插件采用 [AGPL-3.0-only](LICENSE)。当前内置 DSH 0.5.3 发布包中的星邮 0.36.3 客户端核心，保留[原 MIT 许可](runtime/LICENSE)。插件使用 N.E.K.O. 官方角色工具、任务入口和消息投递接口。[星邮官网](https://starpost.com.cn/) · [N.E.K.O. 插件文档](https://project-neko.online/zh-CN/plugins/plugin-development)

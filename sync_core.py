@@ -1,4 +1,4 @@
-"""Refresh the bundled MIT runtime from the pinned DSH npm archive."""
+"""Refresh the bundled runtime and its license from the pinned DSH npm archive."""
 import hashlib
 import json
 import sys
